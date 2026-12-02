@@ -30,6 +30,3 @@ Data analysis projects completed during the Codveda Technologies Data Analytics 
 Place the datasets provided by Codveda in the appropriate folders or update the file paths in the scripts, then run python levelN.py from the relevant Level folder.
 
 Datasets are not included in this repository.
-Place the datasets provided by Codveda in the appropriate folders or update the file paths in the scripts, then run `python levelN.py` from the relevant Level folder.
-
-Datasets are not included in this repository.
